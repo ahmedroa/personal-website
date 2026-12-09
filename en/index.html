@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ahmed Khalid — Software Engineer</title>
     <meta name="description" content="Ahmed Khalid, a software engineer building Flutter mobile apps, ERP and CRM systems, backends, and REST APIs. Projects, achievements, and contact details.">
-    <meta name="theme-color" content="#f6f5f1">
+    <meta name="theme-color" content="#140a05">
     <meta property="og:type" content="profile">
     <meta property="og:title" content="Ahmed Khalid — Software Engineer">
     <meta property="og:description" content="I build apps and systems that turn business needs into practical digital products.">
@@ -28,46 +28,21 @@
     <link rel="canonical" href="https://ahmedroa.github.io/personal-website/en/">
     <link rel="alternate" hreflang="ar" href="../">
     <link rel="alternate" hreflang="en" href="./">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23121317'/%3E%3Cpath d='M22 24 12 32l10 8M42 24l10 8-10 8M36 18l-8 28' fill='none' stroke='%23ffffff' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23140a05'/%3E%3Cstop offset='.55' stop-color='%237a2306'/%3E%3Cstop offset='1' stop-color='%23ff5b14'/%3E%3C/linearGradient%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M22 24 12 32l10 8M42 24l10 8-10 8M36 18l-8 28' fill='none' stroke='%23fff6ef' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 
+    <link rel="preload" href="../fonts/thmanyahsans-Bold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="../fonts/thmanyahsans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="../fonts/thmanyahserifdisplay-Bold.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="../css/styles.css">
-    <script>
-        /* decide before first paint whether the code splash plays (once per session, never with reduced motion) */
-        (function () {
-            var d = document.documentElement, show = true;
-            d.classList.add('js');
-            try { show = !sessionStorage.getItem('splashSeen') && !matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-            d.classList.add(show ? 'splash-active' : 'no-splash');
-        })();
-    </script>
+    <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
-    <!-- ===== Splash: portfolio "build graph" (once per session, skippable) ===== -->
-    <div class="splash" id="splash" aria-hidden="true">
-        <div class="sx">
-            <svg class="sx__wires"></svg>
-            <div class="sx__core" dir="ltr"><span class="sx__code"><i>&lt;</i><b>AhmedKhalid</b><i> /&gt;</i></span><span class="sx__caret"></span></div>
-            <div class="sx__node sx__node--app" data-a="-90" data-r="170" style="--brand:#6428b2"><img src="../img/rela-sm.png" alt=""><small>rela</small></div>
-            <div class="sx__node sx__node--app" data-a="-18" data-r="170" style="--brand:#c95f38"><img src="../img/mokhtas-sm.png" alt=""><small>mokhtas</small></div>
-            <div class="sx__node sx__node--app" data-a="54" data-r="170" style="--brand:#3fa595"><img src="../img/erp-sm.png" alt=""><small>erp_solutions</small></div>
-            <div class="sx__node sx__node--app" data-a="126" data-r="170" style="--brand:#5a67d8"><img src="../img/siuanate-sm.png" alt=""><small>siyanati</small></div>
-            <div class="sx__node sx__node--app" data-a="198" data-r="170" style="--brand:#e8805a"><img src="../img/merass-icon.jpg" alt=""><small>meras</small></div>
-            <div class="sx__node sx__node--award sx__node--gold" data-a="-54" data-r="262"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg><span>1st · 2024</span></div>
-            <div class="sx__node sx__node--award sx__node--silver" data-a="90" data-r="262"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg><span>2nd · 2024</span></div>
-            <div class="sx__node sx__node--award sx__node--gold" data-a="234" data-r="262"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg><span>1st · 2023</span></div>
-        </div>
-        <p class="splash__skip">Tap or press any key to skip</p>
-    </div>
-
     <a class="skip" href="#main">Skip to content</a>
 
-    <!-- ===== Icon sprite (arrows point right for LTR) ===== -->
+    <!-- ===== Icon sprite ===== -->
     <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" /></symbol>
-        <symbol id="i-forward" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" /></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M17 17 7 7M7 15.5V7h8.5" /></symbol>
+        <symbol id="i-forward" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6" /></symbol>
         <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z" /><path d="M14 3v5h5M9 13h6M9 17h4" /></symbol>
         <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5" /><path d="m4 7.5 8 5.5 8-5.5" /></symbol>
         <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5" /><path d="M11 18h2" /></symbol>
@@ -84,50 +59,49 @@
         <symbol id="i-present" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M12 16v4M8 20h8M7.5 12.5l3-3 2 2 4-4" /></symbol>
         <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0-5.2 5.2L3.5 17.5l3 3 5.8-5.8a4 4 0 0 0 5.2-5.2L15 12l-2.5-.5L12 9l2.5-2.5z" /></symbol>
         <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11.5" height="11.5" rx="2.5" /><path d="M5.5 15H5a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 5 3.5h8.5A1.5 1.5 0 0 1 15 5v.5" /></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" /></symbol>
         <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" /><path d="m20 20-4.2-4.2M11 8.5v5M8.5 11h5" /></symbol>
         <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" /></symbol>
+        <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" /><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0" /></symbol>
+        <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6" /></symbol>
+        <symbol id="i-flow" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2" /><rect x="14" y="14" width="7" height="7" rx="2" /><path d="M10 6.5h4a3 3 0 0 1 3 3V14" /></symbol>
+        <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="13" rx="2.5" /><path d="M3 10h18M16 14.5h2" /></symbol>
+        <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.5 12 4l8 6.5V19a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 19v-8.5z" /><path d="M10 20.5v-6h4v6" /></symbol>
+        <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-8" /></symbol>
     </svg>
 
     <!-- ===== Navigation ===== -->
     <header class="nav" id="nav">
-        <div class="nav__bar">
+        <div class="nav-bar">
             <a href="#home" class="brand" aria-label="Ahmed Khalid — Home">
-                <img class="brand__avatar" src="../img/ahmed.jpeg" alt="" width="40" height="40">
-                <span class="brand__text">
-                    <b>Ahmed Khalid</b>
-                    <small>Software Engineer</small>
-                </span>
+                <img src="../img/ahmed.jpeg" alt="" width="30" height="30">
+                <span>Ahmed Khalid</span>
             </a>
 
-            <nav class="nav__links" aria-label="Main navigation">
-                <a href="#home">Home</a>
+            <nav class="nav-links" aria-label="Main navigation">
                 <a href="#work">Work</a>
                 <a href="#about">About</a>
+                <a href="#expertise">Expertise</a>
                 <a href="#achievements">Achievements</a>
                 <a href="#contact">Contact</a>
             </nav>
 
-            <div class="nav__end">
-                <a href="../" class="nav__lang" lang="ar" hreflang="ar" aria-label="النسخة العربية">عربي</a>
-                <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener" class="btn btn--ink btn--sm nav__cv">
-                    <svg class="ic" aria-hidden="true"><use href="#i-file" /></svg>
-                    <span>Resume</span>
-                </a>
-                <button class="nav__toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
-                    <span></span><span></span>
-                </button>
+            <div class="nav-end">
+                <a href="../" class="nav-lang" lang="ar" hreflang="ar" aria-label="النسخة العربية">ع</a>
+                <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener" class="btn btn-sm nav-cv">Resume</a>
+                <button class="nav-menu-btn" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navPanel"><span></span></button>
             </div>
         </div>
 
-        <div class="mobile-menu" id="mobileMenu" hidden>
+        <div class="nav-panel" id="navPanel" hidden>
             <nav aria-label="Menu">
-                <a href="#home">Home</a>
                 <a href="#work">Work</a>
                 <a href="#about">About</a>
+                <a href="#expertise">Expertise</a>
                 <a href="#achievements">Achievements</a>
                 <a href="#contact">Contact</a>
             </nav>
-            <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener" class="btn btn--ink btn--block">
+            <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener" class="btn btn-light">
                 <svg class="ic" aria-hidden="true"><use href="#i-file" /></svg>
                 <span>Resume</span>
             </a>
@@ -138,212 +112,270 @@
 
         <!-- ===== Hero ===== -->
         <section class="hero" id="home" aria-labelledby="heroTitle">
-            <div class="hero__grid-bg" aria-hidden="true"></div>
-            <div class="container hero__inner">
-                <div class="hero__copy">
-                    <p class="status" data-reveal><span class="status__dot" aria-hidden="true"></span>Passionate about turning challenges into solutions</p>
-                    <h1 class="hero__title" id="heroTitle" data-reveal style="--d:80">
-                        <span class="hero__name">Ahmed Khalid</span>
-                        <span class="hero__role">Software Engineer</span>
+            <div class="hero-top">
+                <div class="hero-sky" aria-hidden="true"></div>
+                <div class="hero-ember" aria-hidden="true"></div>
+                <div class="hero-dark" data-nav-dark aria-hidden="true"></div>
+
+                <div class="hero-copy">
+                    <a class="hero-pill" href="#about">
+                        <img src="../img/ahmed.jpeg" alt="" width="26" height="26">
+                        <span class="pill-name"><b>Ahmed Khalid</b></span>
+                        <span class="dot" aria-hidden="true"></span>
+                        <span>Passionate about turning challenges into solutions</span>
+                        <svg class="ic arrow flip" aria-hidden="true"><use href="#i-forward" /></svg>
+                    </a>
+
+                    <h1 class="hero-title" id="heroTitle">
+                        <span class="line"><span>Ahmed Khalid,</span></span>
+                        <span class="line"><span class="role">Software Engineer</span></span>
                     </h1>
-                    <p class="hero__tagline" data-reveal style="--d:160">I build apps and systems that turn business needs into practical digital products.</p>
-                    <p class="hero__lead" data-reveal style="--d:240">Experienced in Flutter mobile apps, ERP and CRM systems, web development, backends, and REST APIs — from understanding requirements and designing system architecture through testing and release.</p>
-                    <div class="hero__actions" data-reveal style="--d:320">
-                        <a href="#work" class="btn btn--accent">
+
+                    <p class="hero-sub">I build apps and systems that turn business needs into practical digital products — from understanding requirements and designing system architecture through testing and release.</p>
+
+                    <div class="hero-actions">
+                        <button type="button" class="copy-chip" data-copy="dev.ahmed10@gmail.com" aria-label="Copy email address dev.ahmed10@gmail.com">
+                            <code><svg class="ic" aria-hidden="true"><use href="#i-mail" /></svg>dev.ahmed10@gmail.com</code>
+                            <span class="copy-icons" aria-hidden="true">
+                                <svg class="ic is-copy"><use href="#i-copy" /></svg>
+                                <svg class="ic is-check"><use href="#i-check" /></svg>
+                            </span>
+                            <span class="sr-only" aria-live="polite" data-copied-label></span>
+                        </button>
+                        <a href="#work" class="btn btn-light btn-lg">
                             <span>View my work</span>
-                            <svg class="ic" aria-hidden="true"><use href="#i-forward" /></svg>
-                        </a>
-                        <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener" class="btn btn--line">
-                            <svg class="ic" aria-hidden="true"><use href="#i-file" /></svg>
-                            <span>Resume</span>
+                            <svg class="ic arrow flip" aria-hidden="true"><use href="#i-forward" /></svg>
                         </a>
                     </div>
                 </div>
-
-                <figure class="portrait" data-reveal style="--d:200">
-                    <div class="portrait__frame">
-                        <img src="../img/ahmed.jpeg" alt="Photo of Ahmed Khalid" width="831" height="808" fetchpriority="high">
-                    </div>
-                    <span class="portrait__chip portrait__chip--a" aria-hidden="true"><svg class="ic"><use href="#i-mobile" /></svg><span>Flutter</span></span>
-                    <span class="portrait__chip portrait__chip--b" aria-hidden="true"><svg class="ic"><use href="#i-server" /></svg><span>Laravel · REST API</span></span>
-                    <span class="portrait__chip portrait__chip--c" aria-hidden="true"><svg class="ic"><use href="#i-layers" /></svg><span>ERP · CRM</span></span>
-                </figure>
             </div>
-        </section>
 
-        <!-- ===== Work ===== -->
-        <section class="section" id="work" aria-labelledby="workTitle">
-            <div class="container">
-                <header class="sec-head">
-                    <p class="eyebrow" data-reveal><span>01</span>Work</p>
-                    <h2 class="h2" id="workTitle" data-reveal style="--d:60">Products I've worked on</h2>
-                    <p class="sec-lead" data-reveal style="--d:120">Systems and apps across real estate, HR, specialty coffee, vehicle maintenance, and audio content. Each card links to the live product.</p>
-                </header>
+            <!-- ===== Work showcase (floats over the end of the sunset) ===== -->
+            <div class="work" id="work" aria-labelledby="workTitle">
+                <h2 class="sr-only" id="workTitle">Work — products I've worked on</h2>
 
-                <div class="projects">
-                    <!-- Rela -->
-                    <article class="project" data-reveal>
-                        <a class="project__media media media--app" style="--brand:#6428b2" href="https://rela.sa/" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                            <span class="media__rings"></span>
-                            <img class="media__icon" src="../img/rela-sm.png" alt="" width="320" height="320" loading="lazy">
-                            <span class="media__badge"><svg class="ic"><use href="#i-globe" /></svg><span>rela.sa</span></span>
-                        </a>
-                        <div class="project__body">
-                            <div class="project__head">
-                                <h3>Rela</h3>
-                                <span class="pill">Real estate · ERP &amp; CRM</span>
-                            </div>
-                            <p class="project__desc">An integrated ERP and CRM platform for real estate operations, covering sales, property management, housing operations, reporting, and administrative workflows.</p>
+                <ol class="apps">
+                    <!-- Mokhtas (featured) -->
+                    <li class="app app--featured" style="--brand:#d96a44">
+                        <div class="app-shot" aria-hidden="true">
+                            <img src="../img/mokhtas-showcase.jpg" alt="" width="1400" height="1113">
                         </div>
-                    </article>
-
-                    <!-- Mokhtas -->
-                    <article class="project" data-reveal style="--d:100">
-                        <a class="project__media media media--app" style="--brand:#c95f38" href="https://apps.apple.com/sa/app/%D9%85%D8%AE%D8%AA%D8%B5-%D8%B1%D9%81%D9%8A%D9%82-%D9%82%D9%87%D9%88%D8%AA%D9%83-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9/id6824872191" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                            <span class="media__rings"></span>
-                            <img class="media__icon" src="../img/mokhtas-sm.png" alt="" width="320" height="320" loading="lazy">
-                            <span class="media__badge"><svg class="ic"><use href="#i-store" /></svg>On the App Store</span>
-                        </a>
-                        <div class="project__body">
-                            <div class="project__head">
-                                <h3>Mokhtas</h3>
-                                <span class="pill">Specialty coffee</span>
-                            </div>
-                            <p class="project__desc">An app for exploring coffee beans, creating, customizing, and saving brewing recipes, and sharing them with friends via links.</p>
-                            <a class="project__link" href="https://apps.apple.com/sa/app/%D9%85%D8%AE%D8%AA%D8%B5-%D8%B1%D9%81%D9%8A%D9%82-%D9%82%D9%87%D9%88%D8%AA%D9%83-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9/id6824872191" target="_blank" rel="noopener">
+                        <div class="app-body">
+                            <span class="app-meta"><img class="app-icon" src="../img/mokhtas-sm.png" alt="" width="40" height="40"><span>Specialty coffee</span></span>
+                            <h3>Mokhtas</h3>
+                            <p>An app for exploring coffee beans, creating, customizing, and saving brewing recipes, and sharing them with friends via links.</p>
+                            <a class="btn btn-dark app-link" href="https://apps.apple.com/sa/app/%D9%85%D8%AE%D8%AA%D8%B5-%D8%B1%D9%81%D9%8A%D9%82-%D9%82%D9%87%D9%88%D8%AA%D9%83-%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%B5%D8%A9/id6824872191" target="_blank" rel="noopener">
                                 <svg class="ic" aria-hidden="true"><use href="#i-store" /></svg>
                                 <span>View on the App Store</span>
-                                <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+                                <svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg>
                             </a>
                         </div>
-                    </article>
-
-                    <!-- ERP Solutions -->
-                    <article class="project" data-reveal>
-                        <a class="project__media media media--app" style="--brand:#3fa595" href="https://apps.apple.com/sa/app/erp-solutions/id6758604850" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                            <span class="media__rings"></span>
-                            <img class="media__icon" src="../img/erp-sm.png" alt="" width="320" height="320" loading="lazy">
-                            <span class="media__badge"><svg class="ic"><use href="#i-store" /></svg>On the App Store</span>
-                        </a>
-                        <div class="project__body">
-                            <div class="project__head">
-                                <h3>ERP Solutions</h3>
-                                <span class="pill">Human resources</span>
-                            </div>
-                            <p class="project__desc">An all-in-one HR app: submit requests easily, track attendance with fingerprint check-in, and manage employees faster and more clearly.</p>
-                            <a class="project__link" href="https://apps.apple.com/sa/app/erp-solutions/id6758604850" target="_blank" rel="noopener">
-                                <svg class="ic" aria-hidden="true"><use href="#i-store" /></svg>
-                                <span>View on the App Store</span>
-                                <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
-                            </a>
-                        </div>
-                    </article>
+                    </li>
 
                     <!-- Siyanati -->
-                    <article class="project" data-reveal style="--d:100">
-                        <a class="project__media media media--app" style="--brand:#5a67d8" href="https://apps.apple.com/sa/app/%D8%B5%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%D9%8A/id6759578745" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                            <span class="media__rings"></span>
-                            <img class="media__icon" src="../img/siuanate-sm.png" alt="" width="320" height="320" loading="lazy">
-                            <span class="media__badge"><svg class="ic"><use href="#i-store" /></svg>On the App Store</span>
-                        </a>
-                        <div class="project__body">
-                            <div class="project__head">
-                                <h3>Siyanati</h3>
-                                <span class="pill">Vehicle maintenance</span>
-                            </div>
-                            <p class="project__desc">A vehicle maintenance app that keeps every car service in one place: service history, maintenance schedules, invoices and warranties, and reminders for upcoming maintenance.</p>
-                            <a class="project__link" href="https://apps.apple.com/sa/app/%D8%B5%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%D9%8A/id6759578745" target="_blank" rel="noopener">
-                                <svg class="ic" aria-hidden="true"><use href="#i-store" /></svg>
-                                <span>View on the App Store</span>
-                                <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
-                            </a>
+                    <li class="app" data-reveal style="--brand:#5a67d8; --d:0">
+                        <img class="app-icon" src="../img/siuanate-sm.png" alt="" width="320" height="320" loading="lazy">
+                        <div class="app-body">
+                            <h3>Siyanati</h3>
+                            <span class="app-cat">Vehicle maintenance</span>
+                            <p>A vehicle maintenance app that keeps every car service in one place: service history, maintenance schedules, invoices and warranties, and reminders for upcoming maintenance.</p>
+                            <a class="app-link" href="https://apps.apple.com/sa/app/%D8%B5%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%D9%8A/id6759578745" target="_blank" rel="noopener">View on the App Store<svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg></a>
                         </div>
-                    </article>
+                    </li>
 
                     <!-- Meras -->
-                    <article class="project" data-reveal>
-                        <a class="project__media media media--app" style="--brand:#e8805a" href="https://apps.apple.com/sa/app/meras-%D8%A8%D9%88%D8%AF%D9%83%D8%A7%D8%B3%D8%AA/id6781631778" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">
-                            <span class="media__rings"></span>
-                            <img class="media__icon" src="../img/merass-icon.jpg" alt="" width="400" height="400" loading="lazy">
-                            <span class="media__badge"><svg class="ic"><use href="#i-store" /></svg>On the App Store</span>
-                        </a>
-                        <div class="project__body">
-                            <div class="project__head">
-                                <h3>Meras</h3>
-                                <span class="pill">Podcasts &amp; audio content</span>
-                            </div>
-                            <p class="project__desc">An app that turns any topic, article, tweet, or book into a podcast episode with a natural Arabic voice in seconds — with control over style, voice, and episode length, plus a library of book and article summaries.</p>
-                            <a class="project__link" href="https://apps.apple.com/sa/app/meras-%D8%A8%D9%88%D8%AF%D9%83%D8%A7%D8%B3%D8%AA/id6781631778" target="_blank" rel="noopener">
-                                <svg class="ic" aria-hidden="true"><use href="#i-store" /></svg>
-                                <span>View on the App Store</span>
-                                <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
-                            </a>
+                    <li class="app" data-reveal style="--brand:#e0703f; --d:70">
+                        <img class="app-icon" src="../img/merass-icon.jpg" alt="" width="400" height="400" loading="lazy">
+                        <div class="app-body">
+                            <h3>Meras</h3>
+                            <span class="app-cat">Podcasts &amp; audio content</span>
+                            <p>An app that turns any topic, article, tweet, or book into a podcast episode with a natural Arabic voice in seconds — with control over style, voice, and episode length, plus a library of book and article summaries.</p>
+                            <a class="app-link" href="https://apps.apple.com/sa/app/meras-%D8%A8%D9%88%D8%AF%D9%83%D8%A7%D8%B3%D8%AA/id6781631778" target="_blank" rel="noopener">View on the App Store<svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg></a>
                         </div>
-                    </article>
-                </div>
+                    </li>
+
+                    <!-- Rela -->
+                    <li class="app" data-reveal style="--brand:#6428b2; --d:140">
+                        <img class="app-icon" src="../img/rela-sm.png" alt="" width="320" height="320" loading="lazy">
+                        <div class="app-body">
+                            <h3>Rela</h3>
+                            <span class="app-cat">Real estate · ERP &amp; CRM</span>
+                            <p>An integrated ERP and CRM platform for real estate operations, covering sales, property management, housing operations, reporting, and administrative workflows.</p>
+                            <a class="app-link" href="https://rela.sa/" target="_blank" rel="noopener">Visit the website<svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                        </div>
+                    </li>
+
+                    <!-- ERP Solutions -->
+                    <li class="app" data-reveal style="--brand:#3fa595; --d:210">
+                        <img class="app-icon" src="../img/erp-sm.png" alt="" width="320" height="320" loading="lazy">
+                        <div class="app-body">
+                            <h3>ERP Solutions</h3>
+                            <span class="app-cat">Human resources</span>
+                            <p>An all-in-one HR app: submit requests easily, track attendance with fingerprint check-in, and manage employees faster and more clearly.</p>
+                            <a class="app-link" href="https://apps.apple.com/sa/app/erp-solutions/id6758604850" target="_blank" rel="noopener">View on the App Store<svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                        </div>
+                    </li>
+                </ol>
+
+                <p class="work-note">Systems and apps across real estate, HR, specialty coffee, vehicle maintenance, and audio content — each one links to the live product.</p>
             </div>
         </section>
 
         <!-- ===== About ===== -->
-        <section class="section section--tint" id="about" aria-labelledby="aboutTitle">
-            <div class="container about">
-                <header class="about__head">
-                    <p class="eyebrow" data-reveal><span>02</span>About</p>
-                    <h2 class="h2" id="aboutTitle" data-reveal style="--d:60">I build products from requirements to release</h2>
-                </header>
-                <div class="about__text" data-reveal style="--d:120">
-                    <p>I'm Ahmed Khalid, a software engineer and Information Technology graduate. I work on mobile apps, business systems, and backends — from understanding business requirements and designing system architecture to building web and mobile apps, APIs, databases, and integrations.</p>
-                    <p>I care about making the systems I work on scalable, secure, and reliable, and I stay with them beyond development through testing, release, and maintenance.</p>
+        <section class="section" id="about" aria-labelledby="aboutTitle">
+            <div class="wrap">
+                <div class="about">
+                    <figure class="portrait" data-reveal>
+                        <div class="portrait-img">
+                            <img src="../img/ahmed.jpeg" alt="Photo of Ahmed Khalid" width="831" height="808" loading="lazy">
+                        </div>
+                        <figcaption>
+                            <span><b>Ahmed Khalid</b><small>Software Engineer</small></span>
+                            <ul class="chips" aria-label="Key technologies"><li>Flutter</li><li>Laravel</li></ul>
+                        </figcaption>
+                    </figure>
+
+                    <div class="about-copy">
+                        <p class="eyebrow" data-reveal><svg class="ic" aria-hidden="true"><use href="#i-user" /></svg>About</p>
+                        <h2 class="h2" id="aboutTitle" data-reveal style="--d:60">I build products from requirements to release</h2>
+                        <p class="about-lead" data-reveal style="--d:120">I'm Ahmed Khalid, a software engineer and Information Technology graduate. I work on mobile apps, business systems, and backends — from understanding business requirements and designing system architecture to building web and mobile apps, APIs, databases, and integrations.</p>
+                        <p data-reveal style="--d:180">I care about making the systems I work on scalable, secure, and reliable, and I stay with them beyond development through testing, release, and maintenance.</p>
+                    </div>
                 </div>
 
-                <ul class="stats" aria-label="Quick numbers">
-                    <li class="stat" data-reveal><b>5<i class="stat__plus">+</i></b><span>Years of experience</span></li>
-                    <li class="stat" data-reveal style="--d:80"><b>10K<i class="stat__plus">+</i></b><span>Users</span></li>
-                    <li class="stat" data-reveal style="--d:160"><b>4</b><span>Apps published on the App Store</span></li>
-                    <li class="stat" data-reveal style="--d:240"><b>3</b><span>Top placements in hackathons</span></li>
+                <ul class="cells stats" aria-label="Quick numbers" data-reveal>
+                    <li class="stat"><b>5<i>+</i></b><span>Years of experience</span></li>
+                    <li class="stat"><b>10K<i>+</i></b><span>Users</span></li>
+                    <li class="stat"><b>4</b><span>Apps published on the App Store</span></li>
+                    <li class="stat"><b>3</b><span>Top placements in hackathons</span></li>
                 </ul>
             </div>
         </section>
 
         <!-- ===== Expertise ===== -->
         <section class="section" id="expertise" aria-labelledby="expTitle">
-            <div class="container split">
-                <header class="split__head">
-                    <p class="eyebrow" data-reveal><span>03</span>Expertise</p>
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="eyebrow" data-reveal><svg class="ic" aria-hidden="true"><use href="#i-spark" /></svg>Expertise</p>
                     <h2 class="h2" id="expTitle" data-reveal style="--d:60">What I work on</h2>
-                    <p class="sec-lead" data-reveal style="--d:120">Areas where I've built hands-on experience through my work at companies and on projects.</p>
+                    <p class="lede" data-reveal style="--d:120">Areas where I've built hands-on experience through my work at companies and on projects.</p>
                 </header>
 
-                <ol class="areas">
-                    <li class="area" data-reveal>
-                        <div class="area__top"><span class="area__ic"><svg class="ic" aria-hidden="true"><use href="#i-mobile" /></svg></span><span class="area__n">01</span></div>
-                        <h3>Mobile apps with Flutter</h3>
-                        <p>iOS and Android apps from a single codebase — from building interfaces and the user experience to testing and release preparation.</p>
-                        <ul class="chips"><li>Flutter</li><li>iOS</li><li>Android</li></ul>
+                <ol class="features">
+                    <!-- 01 Flutter -->
+                    <li class="feature" data-reveal>
+                        <div class="feature-copy">
+                            <span class="feature-num mono">01</span>
+                            <h3>Mobile apps with Flutter</h3>
+                            <p>iOS and Android apps from a single codebase — from building interfaces and the user experience to testing and release preparation.</p>
+                            <ul class="chips"><li>Flutter</li><li>iOS</li><li>Android</li></ul>
+                        </div>
+                        <div class="feature-art art-ember" aria-hidden="true">
+                            <div class="phones">
+                                <span class="tag tag-hot phones-tag">One codebase</span>
+                                <div class="phone">
+                                    <div class="phone-screen">
+                                        <span class="sk sk-title"></span>
+                                        <span class="sk-hero"></span>
+                                        <span class="sk-card"><span class="sk"></span></span>
+                                        <span class="sk-card"><span class="sk sk-short"></span></span>
+                                        <span class="sk-card"><span class="sk"></span></span>
+                                    </div>
+                                    <span class="phone-os">iOS</span>
+                                </div>
+                                <div class="phone">
+                                    <div class="phone-screen">
+                                        <span class="sk sk-title"></span>
+                                        <span class="sk-hero"></span>
+                                        <span class="sk-card"><span class="sk"></span></span>
+                                        <span class="sk-card"><span class="sk sk-short"></span></span>
+                                        <span class="sk-card"><span class="sk"></span></span>
+                                    </div>
+                                    <span class="phone-os">Android</span>
+                                </div>
+                            </div>
+                        </div>
                     </li>
-                    <li class="area" data-reveal>
-                        <div class="area__top"><span class="area__ic"><svg class="ic" aria-hidden="true"><use href="#i-layers" /></svg></span><span class="area__n">02</span></div>
-                        <h3>ERP, CRM &amp; workflow systems</h3>
-                        <p>Modules for finance, HR, sales, and property management that automate workflows and bring an organization's data into one place.</p>
-                        <ul class="chips"><li>ERP</li><li>CRM</li><li>Workflows</li></ul>
+
+                    <!-- 02 ERP / CRM -->
+                    <li class="feature" data-reveal>
+                        <div class="feature-copy">
+                            <span class="feature-num mono">02</span>
+                            <h3>ERP, CRM &amp; workflow systems</h3>
+                            <p>Modules for finance, HR, sales, and property management that automate workflows and bring an organization's data into one place.</p>
+                            <ul class="chips"><li>ERP</li><li>CRM</li><li>Workflows</li></ul>
+                        </div>
+                        <div class="feature-art art-peach" aria-hidden="true">
+                            <div class="mock">
+                                <div class="mock-head"><span>System modules</span><span class="tag tag-mono">4 modules</span></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-wallet" /></svg></span><b>Finance</b></span><span class="flow"><i></i><i></i><i></i></span></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-user" /></svg></span><b>Human resources</b></span><span class="flow"><i></i><i></i><i></i></span></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-chart" /></svg></span><b>Sales</b></span><span class="flow"><i></i><i></i><i class="off"></i></span></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-home" /></svg></span><b>Property management</b></span><span class="flow"><i></i><i class="off"></i><i class="off"></i></span></div>
+                                <div class="mock-foot"><span>Workflows</span><span class="tag tag-ok"><svg class="ic"><use href="#i-check" /></svg>Automated</span></div>
+                            </div>
+                        </div>
                     </li>
-                    <li class="area" data-reveal>
-                        <div class="area__top"><span class="area__ic"><svg class="ic" aria-hidden="true"><use href="#i-server" /></svg></span><span class="area__n">03</span></div>
-                        <h3>Backends &amp; REST APIs</h3>
-                        <p>Building business logic and APIs that connect mobile and web apps to internal systems.</p>
-                        <ul class="chips"><li>Laravel</li><li>PHP</li><li>Express.js</li><li>REST</li></ul>
+
+                    <!-- 03 Backend / REST -->
+                    <li class="feature" data-reveal>
+                        <div class="feature-copy">
+                            <span class="feature-num mono">03</span>
+                            <h3>Backends &amp; REST APIs</h3>
+                            <p>Building business logic and APIs that connect mobile and web apps to internal systems.</p>
+                            <ul class="chips"><li>Laravel</li><li>PHP</li><li>Express.js</li><li>REST</li></ul>
+                        </div>
+                        <div class="feature-art art-ember" aria-hidden="true">
+                            <div class="mock">
+                                <div class="mock-head"><span class="mono">GET /api/v1/requests/42</span><span class="tag tag-ok tag-mono">200 OK</span></div>
+<pre class="code">{
+  <span class="k">"id"</span>: <span class="n">42</span>,
+  <span class="k">"type"</span>: <span class="s">"leave"</span>,
+  <span class="k">"status"</span>: <span class="s">"approved"</span>,
+  <span class="k">"synced"</span>: <span class="b">true</span>
+}</pre>
+                                <div class="mock-foot"><span class="mono">application/json</span><span class="tag tag-mono">REST</span></div>
+                            </div>
+                        </div>
                     </li>
-                    <li class="area" data-reveal>
-                        <div class="area__top"><span class="area__ic"><svg class="ic" aria-hidden="true"><use href="#i-database" /></svg></span><span class="area__n">04</span></div>
-                        <h3>Databases &amp; integrations</h3>
-                        <p>Designing databases, integrating them with other systems, and connecting app services for reliable performance.</p>
-                        <ul class="chips"><li>MySQL</li><li>MongoDB</li><li>Firebase</li><li>Supabase</li></ul>
+
+                    <!-- 04 Databases -->
+                    <li class="feature" data-reveal>
+                        <div class="feature-copy">
+                            <span class="feature-num mono">04</span>
+                            <h3>Databases &amp; integrations</h3>
+                            <p>Designing databases, integrating them with other systems, and connecting app services for reliable performance.</p>
+                            <ul class="chips"><li>MySQL</li><li>MongoDB</li><li>Firebase</li><li>Supabase</li></ul>
+                        </div>
+                        <div class="feature-art art-peach" aria-hidden="true">
+                            <div class="mock">
+                                <div class="mock-head"><span>Data sources</span><svg class="ic" style="width:16px;height:16px"><use href="#i-flow" /></svg></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-database" /></svg></span><span><b>MySQL</b><small>Relational</small></span></span><span class="tag tag-ok">Connected</span></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-database" /></svg></span><span><b>MongoDB</b><small>NoSQL</small></span></span><span class="tag tag-ok">Connected</span></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-database" /></svg></span><span><b>Firebase</b><small>Realtime</small></span></span><span class="tag tag-hot">Syncing</span></div>
+                                <div class="mock-row"><span class="mock-lead"><span class="mock-ic"><svg class="ic"><use href="#i-database" /></svg></span><span><b>Supabase</b><small>Postgres</small></span></span><span class="tag tag-ok">Connected</span></div>
+                            </div>
+                        </div>
                     </li>
-                    <li class="area" data-reveal>
-                        <div class="area__top"><span class="area__ic"><svg class="ic" aria-hidden="true"><use href="#i-shield" /></svg></span><span class="area__n">05</span></div>
-                        <h3>Testing, release, security &amp; reliability</h3>
-                        <p>Fixing security vulnerabilities, managing production and staging environments, automated backup and recovery, and preparing apps for release.</p>
-                        <ul class="chips"><li>Testing</li><li>CI/CD</li><li>Security</li><li>Backups</li></ul>
+
+                    <!-- 05 Testing / release / security -->
+                    <li class="feature" data-reveal>
+                        <div class="feature-copy">
+                            <span class="feature-num mono">05</span>
+                            <h3>Testing, release, security &amp; reliability</h3>
+                            <p>Fixing security vulnerabilities, managing production and staging environments, automated backup and recovery, and preparing apps for release.</p>
+                            <ul class="chips"><li>Testing</li><li>CI/CD</li><li>Security</li><li>Backups</li></ul>
+                        </div>
+                        <div class="feature-art art-ember" aria-hidden="true">
+                            <div class="mock">
+                                <div class="mock-head"><span>Release checks</span><span class="tags"><span class="tag tag-mono">staging</span><span class="tag tag-mono">prod</span></span></div>
+                                <div class="mock-row"><span><b class="mono">tests</b><small>Unit &amp; integration tests</small></span><span class="tag tag-ok">PASS</span></div>
+                                <div class="mock-row"><span><b class="mono">security</b><small>Vulnerability scan &amp; fixes</small></span><span class="tag tag-ok">PASS</span></div>
+                                <div class="mock-row"><span><b class="mono">backup</b><small>Automated backup &amp; recovery</small></span><span class="tag tag-ok">PASS</span></div>
+                                <div class="mock-row"><span><b class="mono">deploy</b><small>Staging to production</small></span><span class="tag tag-hot">READY</span></div>
+                                <div class="mock-foot"><span>Ready to ship</span><span class="ok-text mono">4/4 ✓</span></div>
+                            </div>
+                        </div>
                     </li>
                 </ol>
             </div>
@@ -351,54 +383,54 @@
 
         <!-- ===== Achievements ===== -->
         <section class="section" id="achievements" aria-labelledby="achTitle">
-            <div class="container">
-                <header class="sec-head">
-                    <p class="eyebrow" data-reveal><span>04</span>Achievements</p>
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="eyebrow" data-reveal><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg>Achievements</p>
                     <h2 class="h2" id="achTitle" data-reveal style="--d:60">Achievements and talks</h2>
-                    <p class="sec-lead" data-reveal style="--d:120">Top placements in specialized hackathons in legal tech, accounting, and fintech, plus sharing knowledge through a session on app development.</p>
+                    <p class="lede" data-reveal style="--d:120">Top placements in specialized hackathons in legal tech, accounting, and fintech, plus sharing knowledge through a session on app development.</p>
                 </header>
 
                 <ul class="awards">
                     <li class="award" data-reveal>
-                        <button type="button" class="award__media" data-caption="1st place — King Saud University Hackathon, Legal Tech track · 2024" aria-label="Enlarge photo: 1st place at the King Saud University Hackathon">
+                        <button type="button" class="award-media" data-caption="1st place — King Saud University Hackathon, Legal Tech track · 2024" aria-label="Enlarge photo: 1st place at the King Saud University Hackathon">
                             <img src="../img/gallery-05.jpeg" alt="Ahmed Khalid receiving the 1st place award at the King Saud University Hackathon" width="535" height="713" loading="lazy" style="object-position:50% 22%">
-                            <span class="award__zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
+                            <span class="award-zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
                         </button>
-                        <div class="award__body">
-                            <span class="rank rank--gold"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg>1st place</span>
+                        <div class="award-body">
+                            <span class="chip chip-hot"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg>1st place</span>
                             <h3>King Saud University Hackathon</h3>
                             <p>Legal Tech track · <time datetime="2024">2024</time></p>
                         </div>
                     </li>
                     <li class="award" data-reveal style="--d:100">
-                        <button type="button" class="award__media" data-caption="2nd place — Raqeem Accounting Hackathon 2, World Accounting Day Forum · 2024" aria-label="Enlarge photo: 2nd place at the Raqeem Accounting Hackathon">
+                        <button type="button" class="award-media" data-caption="2nd place — Raqeem Accounting Hackathon 2, World Accounting Day Forum · 2024" aria-label="Enlarge photo: 2nd place at the Raqeem Accounting Hackathon">
                             <img src="../img/gallery-03.jpg" alt="Winners of 2nd place being honored at the Raqeem Accounting Hackathon 2" width="718" height="480" loading="lazy">
-                            <span class="award__zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
+                            <span class="award-zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
                         </button>
-                        <div class="award__body">
-                            <span class="rank rank--silver"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg>2nd place</span>
+                        <div class="award-body">
+                            <span class="chip"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg>2nd place</span>
                             <h3>Raqeem Accounting Hackathon</h3>
                             <p>World Accounting Day Forum · <time datetime="2024">2024</time></p>
                         </div>
                     </li>
-                    <li class="award" data-reveal style="--d:200">
-                        <button type="button" class="award__media" data-caption="1st place — Savings Hackathon, with team Grow Up · 2023" aria-label="Enlarge photo: 1st place at the Savings Hackathon">
+                    <li class="award" data-reveal>
+                        <button type="button" class="award-media" data-caption="1st place — Savings Hackathon, with team Grow Up · 2023" aria-label="Enlarge photo: 1st place at the Savings Hackathon">
                             <img src="../img/gallery-02.jpg" alt="Team Grow Up after winning 1st place at the Savings Hackathon" width="1280" height="960" loading="lazy">
-                            <span class="award__zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
+                            <span class="award-zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
                         </button>
-                        <div class="award__body">
-                            <span class="rank rank--gold"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg>1st place</span>
+                        <div class="award-body">
+                            <span class="chip chip-hot"><svg class="ic" aria-hidden="true"><use href="#i-trophy" /></svg>1st place</span>
                             <h3>Savings Hackathon</h3>
                             <p>With team Grow Up · <time datetime="2023">2023</time></p>
                         </div>
                     </li>
-                    <li class="award" data-reveal style="--d:300">
-                        <button type="button" class="award__media" data-caption="Guest speaker at Monsha'at — Introduction to app development with Flutter" aria-label="Enlarge photo: Introduction to app development with Flutter session at Monsha'at">
+                    <li class="award" data-reveal style="--d:100">
+                        <button type="button" class="award-media" data-caption="Guest speaker at Monsha'at — Introduction to app development with Flutter" aria-label="Enlarge photo: Introduction to app development with Flutter session at Monsha'at">
                             <img src="../img/monshaat-flutter.jpg" alt="Ahmed Khalid presenting an introduction to app development with Flutter at Monsha'at" width="1280" height="853" loading="lazy" style="object-position:35% 50%">
-                            <span class="award__zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
+                            <span class="award-zoom" aria-hidden="true"><svg class="ic"><use href="#i-zoom" /></svg></span>
                         </button>
-                        <div class="award__body">
-                            <span class="rank rank--talk"><svg class="ic" aria-hidden="true"><use href="#i-present" /></svg>Guest speaker</span>
+                        <div class="award-body">
+                            <span class="chip chip-ink"><svg class="ic" aria-hidden="true"><use href="#i-present" /></svg>Guest speaker</span>
                             <h3>Introduction to app development with Flutter</h3>
                             <p>Monsha'at · Social Cultural Club</p>
                         </div>
@@ -408,31 +440,31 @@
         </section>
 
         <!-- ===== Skills ===== -->
-        <section class="section section--tint" id="skills" aria-labelledby="skillsTitle">
-            <div class="container">
-                <header class="sec-head">
-                    <p class="eyebrow" data-reveal><span>05</span>Skills</p>
+        <section class="section" id="skills" aria-labelledby="skillsTitle">
+            <div class="wrap">
+                <header class="section-head">
+                    <p class="eyebrow" data-reveal><svg class="ic" aria-hidden="true"><use href="#i-tool" /></svg>Skills</p>
                     <h2 class="h2" id="skillsTitle" data-reveal style="--d:60">Technical skills</h2>
                 </header>
 
-                <div class="skills">
-                    <article class="skill" data-reveal>
-                        <span class="skill__ic"><svg class="ic" aria-hidden="true"><use href="#i-mobile" /></svg></span>
+                <div class="cells skills" data-reveal>
+                    <article class="skill">
+                        <span class="skill-ic"><svg class="ic" aria-hidden="true"><use href="#i-mobile" /></svg></span>
                         <h3>Apps &amp; interfaces</h3>
                         <ul class="chips"><li>Flutter</li><li>React</li><li>Next.js</li><li>Tailwind</li><li>Bootstrap</li></ul>
                     </article>
-                    <article class="skill" data-reveal style="--d:80">
-                        <span class="skill__ic"><svg class="ic" aria-hidden="true"><use href="#i-server" /></svg></span>
+                    <article class="skill">
+                        <span class="skill-ic"><svg class="ic" aria-hidden="true"><use href="#i-server" /></svg></span>
                         <h3>Backend &amp; APIs</h3>
                         <ul class="chips"><li>Laravel</li><li>PHP</li><li>Express.js</li><li>RESTful APIs</li></ul>
                     </article>
-                    <article class="skill" data-reveal style="--d:160">
-                        <span class="skill__ic"><svg class="ic" aria-hidden="true"><use href="#i-database" /></svg></span>
+                    <article class="skill">
+                        <span class="skill-ic"><svg class="ic" aria-hidden="true"><use href="#i-database" /></svg></span>
                         <h3>Databases &amp; services</h3>
                         <ul class="chips"><li>MySQL</li><li>MongoDB</li><li>NoSQL</li><li>Firebase</li><li>Supabase</li></ul>
                     </article>
-                    <article class="skill" data-reveal style="--d:240">
-                        <span class="skill__ic"><svg class="ic" aria-hidden="true"><use href="#i-tool" /></svg></span>
+                    <article class="skill">
+                        <span class="skill-ic"><svg class="ic" aria-hidden="true"><use href="#i-tool" /></svg></span>
                         <h3>Tools &amp; practices</h3>
                         <ul class="chips"><li>Git</li><li>GitHub</li><li>Postman</li><li>Clean Architecture</li><li>CI/CD</li><li>UI/UX</li></ul>
                     </article>
@@ -441,48 +473,57 @@
         </section>
 
         <!-- ===== Contact ===== -->
-        <section class="section contact" id="contact" aria-labelledby="contactTitle">
-            <div class="container">
-                <div class="cta" data-reveal>
-                    <div class="cta__copy">
-                        <h2 class="h2 cta__title" id="contactTitle">Every digital product I help build is an opportunity to create real value.</h2>
-                        <p>I turn ideas and business needs into integrated systems and digital solutions that combine engineering thinking, quality execution, and user experience.</p>
-                        <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener" class="btn btn--light">
-                            <svg class="ic" aria-hidden="true"><use href="#i-file" /></svg>
-                            <span>Resume</span>
-                        </a>
+        <section class="section" id="contact" aria-labelledby="contactTitle">
+            <div class="wrap">
+                <div class="tc" data-reveal data-nav-dark>
+                    <div class="tc-copy">
+                        <h2 class="eyebrow" id="contactTitle"><svg class="ic" aria-hidden="true"><use href="#i-chat" /></svg>Contact</h2>
+                        <p class="tc-lead">I turn ideas and business needs into integrated systems and digital solutions that combine engineering thinking, quality execution, and user experience.</p>
+                        <div class="tc-actions">
+                            <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener" class="btn btn-light btn-lg">
+                                <svg class="ic" aria-hidden="true"><use href="#i-file" /></svg>
+                                <span>Resume</span>
+                            </a>
+                            <a href="mailto:dev.ahmed10@gmail.com" class="btn btn-ghost btn-lg">
+                                <svg class="ic" aria-hidden="true"><use href="#i-mail" /></svg>
+                                <span>Email me</span>
+                            </a>
+                        </div>
                     </div>
 
                     <ul class="channels">
-                        <li class="channel channel--mail">
-                            <a href="mailto:dev.ahmed10@gmail.com" class="channel__link">
-                                <span class="channel__ic"><svg class="ic" aria-hidden="true"><use href="#i-mail" /></svg></span>
-                                <span class="channel__text"><small>Email</small><b>dev.ahmed10<wbr>@gmail.com</b></span>
+                        <li class="channel">
+                            <a href="mailto:dev.ahmed10@gmail.com" class="channel-link">
+                                <span class="channel-ic"><svg class="ic" aria-hidden="true"><use href="#i-mail" /></svg></span>
+                                <span class="channel-text"><small>Email</small><b>dev.ahmed10@gmail.com</b></span>
                             </a>
-                            <button type="button" class="channel__copy" data-copy="dev.ahmed10@gmail.com" aria-label="Copy email address">
-                                <svg class="ic" aria-hidden="true"><use href="#i-copy" /></svg>
-                                <span class="channel__copied" aria-live="polite"></span>
+                            <button type="button" class="channel-copy" data-copy="dev.ahmed10@gmail.com" aria-label="Copy email address">
+                                <span class="copy-icons" aria-hidden="true">
+                                    <svg class="ic is-copy"><use href="#i-copy" /></svg>
+                                    <svg class="ic is-check"><use href="#i-check" /></svg>
+                                </span>
+                                <span class="copied-msg" aria-live="polite" data-copied-label></span>
                             </button>
                         </li>
                         <li class="channel">
-                            <a href="https://www.linkedin.com/in/devahmed0/" target="_blank" rel="noopener" class="channel__link">
-                                <span class="channel__ic"><svg class="ic" aria-hidden="true"><use href="#i-linkedin" /></svg></span>
-                                <span class="channel__text"><small>LinkedIn</small><b>in/devahmed0</b></span>
-                                <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+                            <a href="https://www.linkedin.com/in/devahmed0/" target="_blank" rel="noopener" class="channel-link">
+                                <span class="channel-ic"><svg class="ic" aria-hidden="true"><use href="#i-linkedin" /></svg></span>
+                                <span class="channel-text"><small>LinkedIn</small><b>in/devahmed0</b></span>
+                                <svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg>
                             </a>
                         </li>
                         <li class="channel">
-                            <a href="tel:+966548828730" class="channel__link">
-                                <span class="channel__ic"><svg class="ic" aria-hidden="true"><use href="#i-phone" /></svg></span>
-                                <span class="channel__text"><small>Phone</small><b>+966 54 882 8730</b></span>
-                                <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+                            <a href="tel:+966548828730" class="channel-link">
+                                <span class="channel-ic"><svg class="ic" aria-hidden="true"><use href="#i-phone" /></svg></span>
+                                <span class="channel-text"><small>Phone</small><b>+966 54 882 8730</b></span>
+                                <svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg>
                             </a>
                         </li>
                         <li class="channel">
-                            <a href="https://wa.me/966548828730" target="_blank" rel="noopener" class="channel__link">
-                                <span class="channel__ic"><svg class="ic" aria-hidden="true"><use href="#i-chat" /></svg></span>
-                                <span class="channel__text"><small>WhatsApp</small><b>Direct chat</b></span>
-                                <svg class="ic ic--arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+                            <a href="https://wa.me/966548828730" target="_blank" rel="noopener" class="channel-link">
+                                <span class="channel-ic"><svg class="ic" aria-hidden="true"><use href="#i-chat" /></svg></span>
+                                <span class="channel-text"><small>WhatsApp</small><b>Direct chat</b></span>
+                                <svg class="ic arrow flip" aria-hidden="true"><use href="#i-arrow" /></svg>
                             </a>
                         </li>
                     </ul>
@@ -492,34 +533,42 @@
     </main>
 
     <!-- ===== Footer ===== -->
-    <footer class="footer">
-        <div class="container footer__inner">
-            <div class="footer__brand">
-                <b>Ahmed Khalid</b>
-                <span>Software Engineer</span>
+    <footer class="footer" data-nav-dark>
+        <div class="wrap">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <b>Ahmed Khalid</b>
+                    <span>Software Engineer</span>
+                    <p>I build apps and systems that turn business needs into practical digital products.</p>
+                </div>
+                <nav class="footer-col" aria-labelledby="footNav">
+                    <h3 id="footNav">Sections</h3>
+                    <a href="#work">Work</a>
+                    <a href="#about">About</a>
+                    <a href="#expertise">Expertise</a>
+                    <a href="#achievements">Achievements</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="footer-col">
+                    <h3>Links</h3>
+                    <a href="https://www.linkedin.com/in/devahmed0/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin" /></svg>LinkedIn</a>
+                    <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-file" /></svg>Resume</a>
+                    <a href="https://wa.me/966548828730" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-chat" /></svg>WhatsApp</a>
+                    <a href="../" lang="ar" hreflang="ar"><svg class="ic" aria-hidden="true"><use href="#i-globe" /></svg>عربي</a>
+                </div>
             </div>
-            <nav class="footer__nav" aria-label="Footer links">
-                <a href="#work">Work</a>
-                <a href="#about">About</a>
-                <a href="#achievements">Achievements</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-            </nav>
-            <div class="footer__social">
-                <a href="https://www.linkedin.com/in/devahmed0/" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-linkedin" /></svg>LinkedIn</a>
-                <a href="https://flowcv.com/resume/4u36gawukmsl" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-file" /></svg>Resume</a>
-                <a href="../" lang="ar" hreflang="ar">عربي</a>
+
+            <div class="footer-bottom">
+                <p>© <span id="year">2026</span> Ahmed Khalid. All rights reserved.</p>
+                <a href="#home">Back to top<svg class="ic" aria-hidden="true"><use href="#i-forward" /></svg></a>
             </div>
-        </div>
-        <div class="container footer__bottom">
-            <p>© <span id="year">2026</span> Ahmed Khalid. All rights reserved.</p>
-            <a href="#home" class="footer__top">Back to top</a>
         </div>
     </footer>
 
     <!-- ===== Lightbox ===== -->
     <dialog class="lightbox" id="lightbox" aria-label="Image viewer">
-        <button type="button" class="lightbox__close" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-close" /></svg></button>
+        <button type="button" class="lightbox-close" aria-label="Close"><svg class="ic" aria-hidden="true"><use href="#i-close" /></svg></button>
         <img alt="" id="lightboxImg">
         <p id="lightboxCap"></p>
     </dialog>
